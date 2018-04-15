@@ -40,4 +40,4 @@ Para completar mas las datos de los vuelos, accederemos a la información detall
 
 # Puntos de vista
 
-Durante el proyecto realizamos dos puntos de vistas. utilizando únicamente las tags para extraer la información o bien utilizando además reglas regulares. Los resultados fueron similares pero en cuestión de rendimiento era mejor únicamente utilizando la versión sin reglas regulares, ya que esta ultima además de tardar mas en generar el diccionario extraía información "duplicada", extraía el mismo vuelo para cada compañía que lo gestionaba, cuando no era necesario. 
+Durante el proyecto realizamos dos puntos de vistas. utilizando únicamente las tags para extraer la información o bien utilizando además reglas regulares. Los resultados fueron similares, pero en cuestión de rendimiento era mejor únicamente utilizando la versión sin reglas regulares, ya que esta ultima además de tardar mas en generar el diccionario extraía información "duplicada", extraía el mismo vuelo para cada compañía que lo gestionaba, cuando no era necesario. 
