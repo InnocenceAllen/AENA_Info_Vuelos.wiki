@@ -37,7 +37,7 @@ Además el proyecto incluye las siguientes carpetas y archivos
 * **LICENSE** contiene la licencia bajo la cual se distribuye el código (MIT)
 * **requirements.txt** enumera las dependencias del proyecto
 * **setup.py** archivo de configuración utilizado para la instalación del módulo de python
-* **sample_data.csv** colección de datos de ejemplo
+* **infovuelos_sample.csv** colección de datos de ejemplo
 * Carpeta **html_samples**: incluye el código html de algunas páginas obtenidas de la Web de AENA para ayudarnos a entender la estructura de dichas páginas, lo cual ha sido esencial para escribir el código de nuestro scraper
 * Carpeta **images**: contiene imágenes utilizas en el README
 
