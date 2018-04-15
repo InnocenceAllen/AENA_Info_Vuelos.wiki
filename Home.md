@@ -35,4 +35,4 @@ Nuestro sistema obtiene los datos realizando búsquedas de hasta 3 niveles de pr
 
 Para completar mas las datos de los vuelos, accederemos a la información detallada que tienen  accediendo a los links contenidos en el identificador de vuelo, e iremos generando por cada vuelo una fila con los datos siguientes:
 
-> flightNumber; plane; departure_date; departure_time; departure_airport; departure_terminal; departure_status; departure_weather;departure_counter; departure_door; arrivals_date; arrivals_time; arrivals_airport; arrivals_terminal; arrivals_status; arrivals_weather; arrivals_room; arrivals_belt; timestam <
+> flightNumber; plane; departure_date; departure_time; departure_airport; departure_terminal; departure_status; departure_weather;departure_counter; departure_door; arrivals_date; arrivals_time; arrivals_airport; arrivals_terminal; arrivals_status; arrivals_weather; arrivals_room; arrivals_belt; timestam 
