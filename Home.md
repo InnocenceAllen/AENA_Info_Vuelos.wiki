@@ -36,3 +36,8 @@ Nuestro sistema obtiene los datos realizando búsquedas de hasta 3 niveles de pr
 Para completar mas las datos de los vuelos, accederemos a la información detallada que tienen  accediendo a los links contenidos en el identificador de vuelo, e iremos generando por cada vuelo una fila con los datos siguientes:
 
 > flightNumber; plane; departure_date; departure_time; departure_airport; departure_terminal; departure_status; departure_weather;departure_counter; departure_door; arrivals_date; arrivals_time; arrivals_airport; arrivals_terminal; arrivals_status; arrivals_weather; arrivals_room; arrivals_belt; timestam 
+
+
+# Puntos de vista
+
+Durante el proyecto realizamos dos puntos de vistas. utilizando únicamente las tags para extraer la información o bien utilizando además reglas regulares. Los resultados fueron similares pero en cuestión de rendimiento era mejor únicamente utilizando la versión sin reglas regulares, ya que esta ultima además de tardar mas en generar el diccionario extraía información "duplicada", extraía el mismo vuelo para cada compañía que lo gestionaba, cuando no era necesario. 
